@@ -1,0 +1,31 @@
+{
+  "cv": {
+    "RandomForest": {
+      "rmse_mean": 3.814606708193678,
+      "rmse_std": 0.5624075265124591
+    },
+    "GradientBoosting": {
+      "rmse_mean": 3.6047762553513025,
+      "rmse_std": 0.6625947036808361
+    },
+    "Ridge": {
+      "rmse_mean": 4.911986005978767,
+      "rmse_std": 0.5196730964488092
+    }
+  },
+  "test": {
+    "RandomForest": {
+      "rmse": 2.8299022899365696,
+      "r2": 0.8907959384410822
+    },
+    "GradientBoosting": {
+      "rmse": 2.495990755292875,
+      "r2": 0.9150463867807354
+    },
+    "Ridge": {
+      "rmse": 4.776098692610777,
+      "r2": 0.6889411981966278
+    }
+  },
+  "best_model": "GradientBoosting"
+}
